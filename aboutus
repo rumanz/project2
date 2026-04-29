@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - Eavikivumu</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 30px;
+      background: white;
+      margin-top: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      color: #2c3e50;
+    }
+
+    p {
+      line-height: 1.6;
+      font-size: 16px;
+    }
+
+    .team {
+      margin-top: 20px;
+    }
+
+    .member {
+      background: #ecf0f1;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 6px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      background: #2c3e50;
+      color: white;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>About Eavikivumu</h1>
+  </header>
+
+  <div class="container">
+    <h1>Who We Are</h1>
+    <p>
+      Eavikivumu is a community-focused initiative dedicated to improving lives through innovation,
+      education, and sustainable development. Our mission is to empower individuals and create
+      lasting positive impact in society.
+    </p>
+
+    <h2>Our Mission</h2>
+    <p>
+      To inspire growth, support communities, and provide solutions that make everyday life better.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+      A future where every individual has access to opportunities and resources for success.
+    </p>
+
+    <div class="team">
+      <h2>Our Team</h2>
+
+      <div class="member">
+        <strong>Founder:</strong> Eavikivumu Leadership Team
+      </div>
+
+      <div class="member">
+        <strong>Development:</strong> Creative & Technical Department
+      </div>
+
+      <div class="member">
+        <strong>Support:</strong> Community Engagement Team
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2026 Eavikivumu. All rights reserved.
+  </footer>
+
+</body>
+</html>
